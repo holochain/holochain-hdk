@@ -671,7 +671,7 @@ dependencies = [
  "holochain_wasmer_common",
  "must_future",
  "proptest",
- "proptest-derive",
+ "proptest-derive 0.9.0",
  "rand",
  "serde",
  "serde_bytes",
@@ -693,7 +693,7 @@ dependencies = [
  "holochain_timestamp",
  "holochain_util",
  "proptest",
- "proptest-derive",
+ "proptest-derive 0.9.0",
  "schemars",
  "serde",
  "serde_bytes",
@@ -734,7 +734,7 @@ dependencies = [
  "arbitrary",
  "holochain_serialized_bytes_derive",
  "proptest",
- "proptest-derive",
+ "proptest-derive 0.5.1",
  "rmp-serde",
  "serde",
  "serde-transcode",
@@ -817,7 +817,7 @@ dependencies = [
  "holochain_wasmer_common",
  "holochain_zome_types",
  "proptest",
- "proptest-derive",
+ "proptest-derive 0.9.0",
  "rand",
  "schemars",
  "serde",
@@ -1141,6 +1141,17 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
+]
+
+[[package]]
+name = "proptest-derive"
+version = "0.9.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "587d11bad8340bf431e47b2ca2a3f11ecac3b09ecbf2f6e17dcf6655eead1ca9"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 3.0.5",
 ]
 
 [[package]]
